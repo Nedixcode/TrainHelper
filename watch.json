@@ -1,14 +1,3 @@
 {
-  "watches": [
-    {
-      "id": "mxrjqg65do5",
-      "chat": "1495284782",
-      "from": "Минск",
-      "to": "Лунинец",
-      "date": "2026-12-29",
-      "train": "879Б",
-      "state": "active",
-      "created": 1797511160669
-    }
-  ]
+  "watches": []
 }
